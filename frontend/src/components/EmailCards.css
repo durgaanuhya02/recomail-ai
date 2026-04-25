@@ -1,0 +1,121 @@
+.email-cards { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.cards-count {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.email-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface);
+  transition: box-shadow 0.15s;
+}
+.email-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+
+.error-card { border-color: #fecaca; background: #fef2f2; }
+.error-badge {
+  margin-left: auto;
+  font-size: 0.75rem;
+  color: var(--danger);
+  font-weight: 600;
+}
+.error-msg { padding: 0.5rem 1rem 0.75rem; font-size: 0.8rem; color: var(--danger); }
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.card-index {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  min-width: 28px;
+}
+
+.card-meta { display: flex; flex-direction: column; gap: 0.1rem; flex: 1; min-width: 0; }
+.card-name { font-weight: 600; font-size: 0.9rem; }
+.card-email-addr { font-size: 0.75rem; color: var(--muted); }
+
+.segment-pill {
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.card-actions { display: flex; gap: 0.4rem; margin-left: auto; }
+
+.btn-sm { padding: 0.3rem 0.65rem; font-size: 0.78rem; }
+
+.card-subject {
+  padding: 0.6rem 1rem;
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--border);
+  background: #fafafa;
+}
+.card-subject p { color: var(--text); }
+
+.card-body-wrap { padding: 0.75rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+
+.field-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.email-body {
+  white-space: pre-wrap;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-family: inherit;
+}
+
+.cta-text {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: #eef2ff;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  color: var(--text);
+  outline: none;
+}
+.edit-input:focus { box-shadow: 0 0 0 2px rgba(99,102,241,.2); }
+
+.edit-textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text);
+  outline: none;
+}
+.edit-textarea:focus { box-shadow: 0 0 0 2px rgba(99,102,241,.2); }

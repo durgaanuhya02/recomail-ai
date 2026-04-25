@@ -1,0 +1,43 @@
+.gen-section {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.provider-select {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.provider-select label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.provider-select select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.provider-select select:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.gen-btn { padding: 0.6rem 1.4rem; font-size: 0.95rem; }
+
+.spinner {
+  display: inline-block;
+  width: 14px; height: 14px;
+  border: 2px solid rgba(255,255,255,.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
